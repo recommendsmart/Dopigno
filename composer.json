@@ -25,6 +25,7 @@
     "require": {
         "composer/composer": "^2.9.8",
         "composer/installers": "^2.3",
+        "drupal/better_exposed_filters": "^8.0",
         "drupal/canvas_translate": "@beta",
         "drupal/core-composer-scaffold": "^11.5",
         "drupal/core-project-message": "^11.5",
