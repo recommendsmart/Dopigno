@@ -192,7 +192,7 @@ final class SiteTemplate {
     if ($this->defaultLangcode) {
       array_unshift($available, $this->defaultLangcode);
     }
-    $this->availableLangcodes = array_unique($available);
+    $this->availableLangcodes = array_values(array_unique($available));
   }
 
   /**

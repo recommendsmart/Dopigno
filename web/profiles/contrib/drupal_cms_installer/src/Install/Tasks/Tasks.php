@@ -42,6 +42,10 @@ final class Tasks implements TasksInterface, ContainerInjectionInterface {
 
   /**
    * {@inheritdoc}
+   *
+   * @phpstan-param array<mixed> $install_state
+   *
+   * @phpstan-return array<mixed>
    */
   public function getTasks(array &$install_state): array {
     return [];
@@ -49,15 +53,18 @@ final class Tasks implements TasksInterface, ContainerInjectionInterface {
 
   /**
    * {@inheritdoc}
+   *
+   * @phpstan-param array<mixed> $tasks
+   * @phpstan-param array<mixed> $install_state
    */
   public function alter(array &$tasks, array $install_state): void {
     $translation = $this->getStringTranslation();
     assert($translation instanceof TranslationManager);
 
-    // Add a translator that always loads this profile's translations from a file.
-    // This avoids us needing to import the profile's translations, which are
-    // useless after installation, into the database. Because translators are
-    // tagged services, this works in all stages of the installer.
+    // Add a translator that always loads this profile's translations from a
+    // file. This avoids us needing to import the profile's translations, which
+    // are useless after installation, into the database. Because translators
+    // are tagged services, this works in all stages of the installer.
     $translation->addTranslator(
       new FileTranslation($this->sitePath . '/files/translations', $this->fileSystem),
     );
@@ -121,8 +128,8 @@ final class Tasks implements TasksInterface, ContainerInjectionInterface {
       }
     }
     // Once the site template has been applied, add the chosen language if the
-    // site was set up in another one. This runs before core imports translations
-    // for every language on the site.
+    // site was set up in another one. This runs before core imports
+    // translations for every language on the site.
     $insert_before('install_import_translations', [
       'drupal_cms_installer_add_chosen_language' => [],
     ]);
@@ -135,15 +142,15 @@ final class Tasks implements TasksInterface, ContainerInjectionInterface {
     // translations for this profile.
     $tasks['install_download_translation']['function'] = 'drupal_cms_installer_download_translations';
 
-    // We need to override the database settings form because form alter hooks are
-    // not invoked in the early installer.
+    // We need to override the database settings form because form alter hooks
+    // are not invoked in the early installer.
     $tasks['install_settings_form']['function'] = SiteSettingsForm::class;
 
     // When we install the profile itself, we'll also need User to configure the
     // site and administrator account.
     $install_profile_task = [
-        'function' => 'drupal_cms_installer_install_profile',
-      ] + $tasks['install_install_profile'];
+      'function' => 'drupal_cms_installer_install_profile',
+    ] + $tasks['install_install_profile'];
 
     $configure_form_task = $tasks['install_configure_form'];
     unset($tasks['install_install_profile'], $tasks['install_configure_form']);
@@ -177,18 +184,19 @@ final class Tasks implements TasksInterface, ContainerInjectionInterface {
       'install_configure_form' => $configure_form_task,
     ]);
 
-    // Wrap the install_profile_modules() function, which returns a batch job, and
-    // add all the necessary operations to apply the chosen template recipe.
+    // Wrap the install_profile_modules() function, which returns a batch job,
+    // and add all the necessary operations to apply the chosen template recipe.
     $tasks['install_profile_modules']['function'] = 'drupal_cms_installer_apply_recipes';
 
-    // Replace locale's config langcode rewrite batch with config_language_lock's.
+    // Replace locale's config langcode rewrite batch with
+    // config_language_lock's.
     $tasks['install_finish_translations']['function'] = 'drupal_cms_installer_finish_translations';
 
-    // `drupal_cms_installer_finished()` takes several seconds: it uninstalls this
-    // profile, rebuilds the router, and flushes all caches. Nothing is rendered
-    // while it runs, so without this the browser sits on the last batch page,
-    // showing a progress bar that reached 100% seconds ago. Display a page of our
-    // own first, which stays on screen for the duration.
+    // `drupal_cms_installer_finished()` takes several seconds: it uninstalls
+    // this profile, rebuilds the router, and flushes all caches. Nothing is
+    // rendered while it runs, so without this the browser sits on the last
+    // batch page, showing a progress bar that reached 100% seconds ago. Display
+    // a page of our own first, which stays on screen for the duration.
     $insert_before('install_finished', [
       'drupal_cms_installer_almost_ready' => [
         'function' => 'drupal_cms_installer_almost_ready',
@@ -197,7 +205,7 @@ final class Tasks implements TasksInterface, ContainerInjectionInterface {
       ],
     ]);
 
-    // When the installation is finished, perform additional cleanup tasks (i.e.,
+    // When the installation is finished, perform additional cleanup tasks (i.e.
     // uninstall this profile).
     $tasks['install_finished']['function'] = 'drupal_cms_installer_finished';
   }

@@ -8,5 +8,5 @@
         "drupal/config_language_lock": "^1.0.1",
         "drupal/recipe_locale": "^1"
     },
-    "version": "2.3.0"
+    "version": "2.3.1"
 }
