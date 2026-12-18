@@ -1,9 +1,0 @@
-status: 1
-pattern: '[node:field_first_name] [node:field_last_name]'
-escape: false
-preserve_titles: false
-save: 1
-chunk: '50'
-dependencies:
-  config:
-    - node.type.person
