@@ -58,8 +58,8 @@
 /drush/Commands/contrib/
 /web/core/
 /web/modules/contrib/
-/web/profiles/contrib/
 /web/themes/contrib/
+/web/profiles/contrib/
 /web/libraries/
 /web/private/scripts/quicksilver
 
