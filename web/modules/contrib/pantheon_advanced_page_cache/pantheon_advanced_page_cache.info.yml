@@ -1,0 +1,12 @@
+name: Pantheon Advanced Page Cache
+description: 'Advanced page cache capabilities for Pantheon.'
+package: Performance and scalability
+type: module
+core_version_requirement: ^10 || ^11 || ^12
+incompatible_modules:
+  - big_pipe
+
+# Information added by Drupal.org packaging script on 2026-11-09
+version: '2.5.0'
+project: 'pantheon_advanced_page_cache'
+datestamp: 1794254426

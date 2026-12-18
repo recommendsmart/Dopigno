@@ -1,0 +1,12 @@
+<?php
+
+use Drupal\views\ViewExecutable;
+
+/**
+ * Implements hook_views_pre_render().
+ */
+function person_olivero_views_pre_render(ViewExecutable $view) {
+  if (isset($view) && ($view->id() == 'people')) {
+    $view->element['#attached']['library'][] = 'person_olivero/olivero_tweaks';
+  }
+}

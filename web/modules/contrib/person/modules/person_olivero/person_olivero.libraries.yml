@@ -1,0 +1,5 @@
+olivero_tweaks:
+  version: 1.x
+  css:
+    component:
+      css/olivero-display.css: {}
