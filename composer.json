@@ -33,9 +33,11 @@
         "drupal/core-recommended": "^11.5",
         "drupal/core-vendor-hardening": "^11.5",
         "drupal/drupal_cms_installer": "^2",
+        "drupal/haven_theme": "1.0",
         "drupal/pantheon_advanced_page_cache": "^2.3.1",
         "drupal/person": "^1.0",
         "drupal/site_template_helper": "^2",
+        "drupal/solo": "2.0",
         "internal/dload": "^1.17",
         "pantheon-systems/drupal-integrations": "^11.1",
         "pantheon-upstreams/upstream-configuration": "dev-main"
@@ -51,16 +53,17 @@
     "config": {
         "allow-plugins": {
             "composer/installers": true,
+            "cweagans/composer-patches": true,
+            "dealerdirect/phpcodesniffer-composer-installer": true,
             "drupal/core-composer-scaffold": true,
             "drupal/core-project-message": true,
             "drupal/core-recipe-unpack": true,
             "drupal/core-vendor-hardening": true,
             "drupal/site_template_helper": true,
             "php-http/discovery": true,
+            "phpstan/extension-installer": true,
             "symfony/runtime": true,
-            "dealerdirect/phpcodesniffer-composer-installer": true,
-            "tbachert/spi": true,
-            "phpstan/extension-installer": true
+            "tbachert/spi": true
         },
         "bin-dir": "vendor/bin",
         "sort-packages": true,
