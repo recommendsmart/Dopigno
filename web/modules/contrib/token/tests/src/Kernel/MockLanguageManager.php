@@ -20,7 +20,7 @@ class MockLanguageManager extends ConfigurableLanguageManager {
   /**
    * {@inheritdoc}
    */
-  public function getCurrentLanguage($type = LanguageInterface::TYPE_INTERFACE): LanguageInterface {
+  public function getCurrentLanguage($type = LanguageInterface::TYPE_INTERFACE) {
     if (isset($this->currentLanguages[$type])) {
       return $this->currentLanguages[$type];
     }
@@ -35,7 +35,7 @@ class MockLanguageManager extends ConfigurableLanguageManager {
    * @param \Drupal\Core\Language\LanguageInterface $language
    *   The language.
    */
-  public function setCurrentLanguage($type, LanguageInterface $language): void {
+  public function setCurrentLanguage($type, LanguageInterface $language) {
     $this->currentLanguages[$type] = $language;
   }
 

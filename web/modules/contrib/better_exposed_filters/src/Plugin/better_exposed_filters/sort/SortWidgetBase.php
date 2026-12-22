@@ -2,14 +2,11 @@
 
 namespace Drupal\better_exposed_filters\Plugin\better_exposed_filters\sort;
 
-use Drupal\Core\Config\ConfigFactoryInterface;
 use Drupal\Core\Form\FormStateInterface;
 use Drupal\Core\StringTranslation\StringTranslationTrait;
 use Drupal\better_exposed_filters\BetterExposedFiltersHelper;
 use Drupal\better_exposed_filters\Plugin\BetterExposedFiltersWidgetBase;
 use Drupal\better_exposed_filters\Plugin\BetterExposedFiltersWidgetInterface;
-use Symfony\Component\DependencyInjection\ContainerInterface;
-use Symfony\Component\HttpFoundation\Request;
 
 /**
  * Base class for Better exposed pager widget plugins.
@@ -24,30 +21,10 @@ abstract class SortWidgetBase extends BetterExposedFiltersWidgetBase implements 
    * @var array
    */
   protected array $sortElements = [
+    'sort_bef_combine',
     'sort_by',
     'sort_order',
   ];
-
-  /**
-   * {@inheritdoc}
-   */
-  public function __construct(array $configuration, $plugin_id, $plugin_definition, Request $request, ConfigFactoryInterface $configFactory) {
-    parent::__construct($configuration, $plugin_id, $plugin_definition, $request, $configFactory);
-    $this->sortElements[] = $this->getCombineSortKey();
-  }
-
-  /**
-   * {@inheritdoc}
-   */
-  public static function create(ContainerInterface $container, array $configuration, $plugin_id, $plugin_definition): static {
-    return new static(
-      $configuration,
-      $plugin_id,
-      $plugin_definition,
-      $container->get('request_stack')->getCurrentRequest(),
-      $container->get('config.factory'),
-    );
-  }
 
   /**
    * {@inheritdoc}
@@ -59,11 +36,9 @@ abstract class SortWidgetBase extends BetterExposedFiltersWidgetBase implements 
         'collapsible_label' => $this->t('Sort options'),
         'combine' => FALSE,
         'combine_rewrite' => '',
-        'hide_label' => FALSE,
         'is_secondary' => FALSE,
         'reset' => FALSE,
         'reset_label' => '',
-        'no_reset' => FALSE,
       ],
     ];
   }
@@ -95,19 +70,6 @@ abstract class SortWidgetBase extends BetterExposedFiltersWidgetBase implements 
       '#states' => [
         'enabled' => [
           ':input[name="exposed_form_options[expose_sort_order]"]' => ['checked' => TRUE],
-        ],
-      ],
-    ];
-
-    $form['advanced']['combine_param'] = [
-      '#type' => 'textfield',
-      '#title' => t('Enter a query parameter to use for combined sorts'),
-      '#default_value' => $this->getCombineSortKey(),
-      '#description' => t('This will be the $_GET parameter used in query strings. Useful for preventing collisions between exposed filters when there are multiple instances of BEF on the page.'),
-      '#required' => TRUE,
-      '#states' => [
-        'visible' => [
-          ':input[name="exposed_form_options[bef][sort][configuration][advanced][combine]"]' => ['checked' => TRUE],
         ],
       ],
     ];
@@ -150,17 +112,6 @@ Title Desc|Z -> A</pre> Leave the replacement text blank to remove an option alt
       ],
     ];
 
-    // Keep the exposed sort value when the form's reset button is clicked.
-    // This is distinct from the "Reset sort" option above, which adds a link
-    // that returns the sort to its default; here the exposed sort is simply
-    // left untouched by the global reset button.
-    $form['advanced']['no_reset'] = [
-      '#type' => 'checkbox',
-      '#title' => $this->t('Do not reset the exposed sort'),
-      '#default_value' => !empty($this->configuration['advanced']['no_reset']),
-      '#description' => $this->t('When the user clicks the reset button, the exposed sort keeps its current value instead of being cleared.'),
-    ];
-
     $form['advanced']['collapsible'] = [
       '#type' => 'checkbox',
       '#title' => $this->t('Make sort options collapsible'),
@@ -183,13 +134,6 @@ Title Desc|Z -> A</pre> Leave the replacement text blank to remove an option alt
           ':input[name="exposed_form_options[bef][sort][configuration][advanced][collapsible]"]' => ['checked' => TRUE],
         ],
       ],
-    ];
-
-    $form['advanced']['hide_label'] = [
-      '#type' => 'checkbox',
-      '#title' => $this->t('Hide the label'),
-      '#description' => $this->t('Hides the label visually, so it is still usable for accessibility purposes.'),
-      '#default_value' => !empty($this->configuration['advanced']['hide_label']),
     ];
 
     $form['advanced']['is_secondary'] = [
@@ -249,7 +193,7 @@ Title Desc|Z -> A</pre> Leave the replacement text blank to remove an option alt
         $options = [' ' => $this->configuration['advanced']['reset_label']] + $options;
       }
 
-      $form[$this->getCombineSortKey()] = [
+      $form['sort_bef_combine'] = [
         '#type' => 'select',
         '#options' => $options,
         '#default_value' => $selected,
@@ -262,7 +206,7 @@ Title Desc|Z -> A</pre> Leave the replacement text blank to remove an option alt
 
       // Pretend we're another exposed form widget.
       $form['#info']['sort-sort_bef_combine'] = [
-        'value' => $this->getCombineSortKey(),
+        'value' => 'sort_bef_combine',
       ];
 
       // Remove the existing sort_by and sort_order elements.
@@ -282,10 +226,6 @@ Title Desc|Z -> A</pre> Leave the replacement text blank to remove an option alt
       $form['bef_sort_options'] = [
         '#type' => 'details',
         '#title' => $this->configuration['advanced']['collapsible_label'],
-        '#attributes' => [
-          'class' => ['form-item'],
-        ],
-
       ];
 
       if ($is_secondary) {
@@ -310,18 +250,13 @@ Title Desc|Z -> A</pre> Leave the replacement text blank to remove an option alt
         $this->addElementToGroup($form, $form_state, $element, 'secondary');
       }
 
-      // Visually hide the label if configured.
-      if (!empty($this->configuration['advanced']['hide_label'])) {
-        $form[$element]['#title_display'] = 'invisible';
-      }
-
       // Finally, add some metadata to the form element.
       $this->addContext($form[$element]);
     }
   }
 
   /**
-   * Unpacks sort_by and sort_order from the combine_param element.
+   * Unpacks sort_by and sort_order from the sort_bef_combine element.
    *
    * @param array $form
    *   An associative array containing the structure of the form.
@@ -330,24 +265,14 @@ Title Desc|Z -> A</pre> Leave the replacement text blank to remove an option alt
    */
   public function sortCombineSubmitForm(array $form, FormStateInterface $form_state): void {
     $sort_by = $sort_order = '';
-    $combined = $form_state->getValue($this->getCombineSortKey());
-    if (is_string($combined) && strlen($combined) > 0) {
+    $combined = $form_state->getValue('sort_bef_combine');
+    if (!empty($combined)) {
       $parts = explode('_', $combined);
       $sort_order = trim(array_pop($parts));
       $sort_by = trim(implode('_', $parts));
     }
     $form_state->setValue('sort_by', $sort_by);
     $form_state->setValue('sort_order', $sort_order);
-  }
-
-  /**
-   * Returns the URL parameter that is used for the combine sort feature.
-   *
-   * @return string
-   *   'combine_param' ?? 'sort_bef_combine
-   */
-  public function getCombineSortKey(): string {
-    return $this->configuration['advanced']['combine_param'] ?? 'sort_bef_combine';
   }
 
 }

@@ -16,12 +16,10 @@
         const selAll = Drupal.t('Select All');
         const selNone = Drupal.t('Select None');
 
-        // Set up a prototype button and event handlers. Using <button> here
-        // because it performs an in-page action rather than navigation
-        // (see accessibility guidance on button vs. link).
-        const link = $('<button class="bef-toggle bef-toggle--select-all" aria-pressed="false" type="button">' + selAll + '</button>');
+        // Set up a prototype link and event handlers.
+        const link = $('<a class="bef-toggle bef-toggle--select-all" href="#">' + selAll + '</a>');
         link.click(function (event) {
-          // Don't submit any enclosing form.
+          // Don't actually follow the link...
           event.preventDefault();
           event.stopPropagation();
 
@@ -31,7 +29,6 @@
               .html(selNone)
               .removeClass('bef-toggle--select-all')
               .addClass('bef-toggle--deselect-all')
-              .attr('aria-pressed', 'true')
               .siblings('.bef-select-all-none, .bef-tree')
               .find('input:checkbox').each(function () {
                 $(this).prop('checked', true);
@@ -48,7 +45,6 @@
               .html(selAll)
               .removeClass('bef-toggle--deselect-all')
               .addClass('bef-toggle--select-all')
-              .attr('aria-pressed', 'false')
               .siblings('.bef-select-all-none, .bef-tree')
               .find('input:checkbox').each(function () {
                 $(this).prop('checked', false);

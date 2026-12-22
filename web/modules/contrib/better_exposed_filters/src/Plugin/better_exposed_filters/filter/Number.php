@@ -2,27 +2,26 @@
 
 namespace Drupal\better_exposed_filters\Plugin\better_exposed_filters\filter;
 
-use Drupal\better_exposed_filters\Attribute\FiltersWidget;
 use Drupal\Core\Form\FormStateInterface;
-use Drupal\Core\StringTranslation\TranslatableMarkup;
 
 /**
  * Basic number widget. Input field but with type="number".
+ *
+ * @BetterExposedFiltersFilterWidget(
+ *   id = "bef_number",
+ *   label = @Translation("Number"),
+ * )
  */
-#[FiltersWidget(
-  id: 'bef_number',
-  title: new TranslatableMarkup('Number'),
-)]
 class Number extends FilterWidgetBase {
 
   /**
    * {@inheritdoc}
    */
-  public static function isApplicable(mixed $filter = NULL, array $filter_options = []): bool {
-    /** @var \Drupal\views\Plugin\views\filter\FilterPluginBase $filter */
+  public static function isApplicable(mixed $handler = NULL, array $options = []): bool {
+    /** @var \Drupal\views\Plugin\views\filter\FilterPluginBase $handler */
     $is_applicable = FALSE;
 
-    if (is_a($filter, 'Drupal\views\Plugin\views\filter\NumericFilter')) {
+    if (is_a($handler, 'Drupal\views\Plugin\views\filter\NumericFilter')) {
       $is_applicable = TRUE;
     }
 
@@ -70,7 +69,8 @@ class Number extends FilterWidgetBase {
     // Set the number field.
     $field_id = $this->getExposedFilterFieldId();
 
-    // Handle wrapper element added to exposed filters.
+    // Handle wrapper element added to exposed filters
+    // in https://www.drupal.org/project/drupal/issues/2625136.
     $wrapper_id = $field_id . '_wrapper';
     if (!isset($form[$field_id]) && isset($form[$wrapper_id])) {
       $element = &$form[$wrapper_id][$field_id];

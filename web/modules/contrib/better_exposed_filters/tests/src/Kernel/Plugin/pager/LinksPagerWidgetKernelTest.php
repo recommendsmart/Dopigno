@@ -4,16 +4,14 @@ namespace Drupal\Tests\better_exposed_filters\Kernel\Plugin\pager;
 
 use Drupal\Tests\better_exposed_filters\Kernel\BetterExposedFiltersKernelTestBase;
 use Drupal\views\Views;
-use PHPUnit\Framework\Attributes\Group;
-use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
 
 /**
  * Tests the links pager widget (i.e. "bef").
  *
+ * @group better_exposed_filters
+ *
  * @see \Drupal\better_exposed_filters\Plugin\better_exposed_filters\pager\RadioButtons
  */
-#[Group('better_exposed_filters')]
-#[RunTestsInSeparateProcesses]
 class LinksPagerWidgetKernelTest extends BetterExposedFiltersKernelTestBase {
 
   /**
@@ -23,8 +21,6 @@ class LinksPagerWidgetKernelTest extends BetterExposedFiltersKernelTestBase {
 
   /**
    * Tests the exposed links pager widget.
-   *
-   * @throws \Drupal\Core\Entity\EntityStorageException
    */
   public function testExposedLinks() {
     $view = Views::getView('bef_test');
@@ -45,8 +41,8 @@ class LinksPagerWidgetKernelTest extends BetterExposedFiltersKernelTestBase {
     $this->renderExposedForm($view);
 
     // Check our pager item "items_per_page" is rendered as links.
-    $actual = $this->xpath('//form//div[contains(@id, "items-per-page")]//button[@data-bef-value]');
-    $this->assertCount(4, $actual);
+    $actual = $this->xpath('//form//a[starts-with(@name, "items_per_page")]');
+    $this->assertCount(4, $actual, 'Exposed pager "items_per_page" has correct number of exposed radio buttons.');
 
     $view->destroy();
   }

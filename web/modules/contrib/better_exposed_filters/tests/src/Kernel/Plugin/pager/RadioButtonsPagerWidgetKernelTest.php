@@ -4,16 +4,14 @@ namespace Drupal\Tests\better_exposed_filters\Kernel\Plugin\pager;
 
 use Drupal\Tests\better_exposed_filters\Kernel\BetterExposedFiltersKernelTestBase;
 use Drupal\views\Views;
-use PHPUnit\Framework\Attributes\Group;
-use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
 
 /**
  * Tests the radio buttons pager widget (i.e. "bef").
  *
+ * @group better_exposed_filters
+ *
  * @see \Drupal\better_exposed_filters\Plugin\better_exposed_filters\pager\RadioButtons
  */
-#[Group('better_exposed_filters')]
-#[RunTestsInSeparateProcesses]
 class RadioButtonsPagerWidgetKernelTest extends BetterExposedFiltersKernelTestBase {
 
   /**
@@ -23,8 +21,6 @@ class RadioButtonsPagerWidgetKernelTest extends BetterExposedFiltersKernelTestBa
 
   /**
    * Tests the exposed radio buttons pager widget.
-   *
-   * @throws \Drupal\Core\Entity\EntityStorageException
    */
   public function testExposedRadioButtons() {
     $view = Views::getView('bef_test');
@@ -46,7 +42,7 @@ class RadioButtonsPagerWidgetKernelTest extends BetterExposedFiltersKernelTestBa
 
     // Check our pager item "items_per_page" is rendered as radio buttons.
     $actual = $this->xpath('//form//input[@type="radio" and starts-with(@name, "items_per_page")]');
-    $this->assertCount(4, $actual);
+    $this->assertCount(4, $actual, 'Exposed pager "items_per_page" has correct number of exposed radio buttons.');
 
     $view->destroy();
   }

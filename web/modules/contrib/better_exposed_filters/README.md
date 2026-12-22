@@ -23,7 +23,6 @@ Submit bug reports and feature suggestions, or track changes in the
 - Installation
 - Configuration
 - Integration
-- Theming
 - Maintainers
 
 
@@ -31,8 +30,6 @@ Submit bug reports and feature suggestions, or track changes in the
 
 - Core modules
   - views
-- Contrib library
-  - [NoUiSlider JS](https://www.drupal.org/project/nouislider_js)
 
 ## Installation
 
@@ -40,6 +37,19 @@ Install as you would normally install a contributed Drupal module. For further
 information, see
 [Installing Drupal Modules](https://www.drupal.org/docs/extending-drupal/installing-drupal-modules).
 
+### Use a local version of the Slider library
+
+If you want to use a local library for the Slider functionality instead of 
+loading the library from a CDN, you need to place the library in the `nouislider`
+directory of one of your Drupal installation's `libraries` folders.
+
+As of 7.0.3 we now have a drupal library project to pull from.
+
+#### Install manually
+
+Alternatively, if you don't want to use Composer to manage the library, you could download the library from `https://cdnjs.cloudflare.com/ajax/libs/noUiSlider/15.5.1/nouislider.min.js` and place it into `libraries/nouislider` manually.
+
+Make sure to clear all caches for the changes to take effect.
 
 ## Configuration
 
@@ -55,12 +65,6 @@ Modules that provide additional BEF widgets or support for exposed filters in ge
 - [selective_better_exposed_filters](https://www.drupal.org/project/selective_better_exposed_filters)
 - [configurable_views_filter_block](https://www.drupal.org/project/configurable_views_filter_block)
 - [views_dependent_filters](https://www.drupal.org/project/views_dependent_filters)
-
-## Theming
-
-### Bef Sliders
-
-* Tooltips can be themed by overriding Drupal.theme.befSliderTooltip.
 
 ## Maintainers
 

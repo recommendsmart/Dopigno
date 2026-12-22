@@ -3,16 +3,12 @@
 namespace Drupal\Tests\token\Functional;
 
 use Drupal\Core\Url;
-use PHPUnit\Framework\Attributes\Group;
-use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
 
 /**
  * Test the [current-page:*] tokens.
  *
  * @group token
  */
-#[Group('token')]
-#[RunTestsInSeparateProcesses]
 class TokenCurrentPageTest extends TokenTestBase {
 
   /**

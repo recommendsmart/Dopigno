@@ -42,9 +42,6 @@ abstract class BetterExposedFiltersKernelTestBase extends ViewsKernelTestBase {
     $this->installEntitySchema('taxonomy_vocabulary');
     $this->installEntitySchema('taxonomy_term');
 
-    // Kernel tests skip hook_install(), so pull it in and invoke it directly
-    // to populate the location taxonomy fixtures. hook_install is on Drupal's
-    // procedural-only hook list so it can't be reached via a Hook class.
     \Drupal::moduleHandler()->loadInclude('bef_test', 'install');
     bef_test_install();
 
@@ -60,7 +57,7 @@ abstract class BetterExposedFiltersKernelTestBase extends ViewsKernelTestBase {
    * @return array
    *   The render array.
    */
-  public function getExposedFormRenderArray(ViewExecutable $view): array {
+  public function getExposedFormRenderArray(ViewExecutable $view) {
     $this->executeView($view);
     $exposed_form = $view->display_handler->getPlugin('exposed_form');
     return $exposed_form->renderExposedForm();
@@ -72,7 +69,7 @@ abstract class BetterExposedFiltersKernelTestBase extends ViewsKernelTestBase {
    * @param \Drupal\views\ViewExecutable $view
    *   The view object.
    */
-  protected function renderExposedForm(ViewExecutable $view): void {
+  protected function renderExposedForm(ViewExecutable $view) {
     $output = $this->getExposedFormRenderArray($view);
     $this->setRawContent(\Drupal::service('renderer')->renderRoot($output));
   }
