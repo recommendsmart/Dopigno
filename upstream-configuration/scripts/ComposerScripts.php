@@ -2,7 +2,9 @@
 
 namespace DrupalComposerManaged;
 
+use Composer\Package\Link;
 use Composer\Script\Event;
+use Composer\Semver\VersionParser;
 
 /**
  * Implementation for Composer scripts and Composer hooks.
@@ -31,6 +33,22 @@ class ComposerScripts {
   }
 
   /**
+   * Set a root requirement in the loaded package, so this run resolves it too.
+   */
+  private static function setRootRequire(Event $event, $package, $constraint) {
+    $rootPackage = $event->getComposer()->getPackage();
+    $requires = $rootPackage->getRequires();
+    $requires[$package] = new Link(
+      $rootPackage->getName(),
+      $package,
+      (new VersionParser())->parseConstraints($constraint),
+      Link::TYPE_REQUIRE,
+      $constraint
+    );
+    $rootPackage->setRequires($requires);
+  }
+
+  /**
    * Apply composer.json Updates.
    *
    * During the Composer pre-update hook, check to see if there are any
@@ -55,6 +73,13 @@ class ComposerScripts {
     if (!empty($updatedPlatformPhpVersion) && (empty($platformPhpVersion) || (substr($platformPhpVersion, 0, strlen($pantheonPhpVersion)) != $pantheonPhpVersion))) {
       $io->write("<info>Setting platform.php from '$platformPhpVersion' to '$updatedPlatformPhpVersion' to conform to pantheon php version.</info>");
       $composerJson['config']['platform']['php'] = $updatedPlatformPhpVersion;
+    }
+
+    // composer/installers 2.4.0 fixes GHSA-cq4x-wmwc-7frq; 1.x is blocked by Composer's advisory check.
+    if (isset($composerJson['require']['composer/installers']) && preg_match('/^\^?1\./', $composerJson['require']['composer/installers'])) {
+      $io->write("<info>Updating composer/installers to ^2.4</info>");
+      $composerJson['require']['composer/installers'] = '^2.4';
+      static::setRootRequire($event, 'composer/installers', '^2.4');
     }
 
     // add our post-update-cmd hook if it's not already present
@@ -199,11 +224,14 @@ class ComposerScripts {
    * Determine which patch version to use when the user changes their platform php version.
    */
   private static function bestPhpPatchVersion($pantheonPhpVersion) {
+    // Drupal 12 requires PHP 8.5 at a minimum.
     // Drupal 11 requires PHP 8.3 at a minimum.
     // Drupal 10 requires PHP 8.1 at a minimum.
     // Drupal 9 requires PHP 7.3 at a minimum.
     // Integrated Composer requires PHP 7.1 at a minimum.
     $patchVersions = [
+      '8.5' => '8.5.9',
+      '8.4' => '8.4.24',
       '8.3' => '8.3.14',
       '8.2' => '8.2.26',
       '8.1' => '8.1.31',

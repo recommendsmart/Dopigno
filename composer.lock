@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "28cbb46b896cb6e953d301c58185a044",
+    "content-hash": "bf12ad792908a831a269aed7abcd3ef2",
     "packages": [
         {
             "name": "altcha-org/altcha",
@@ -3529,79 +3529,27 @@
         },
         {
             "name": "drupal/byte",
-            "version": "1.0.6",
+            "version": "1.1.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/byte.git",
-                "reference": "2fd468078ca5adfe842deb62cab7460c816b610e"
+                "reference": "4ca173a3ac39b9ebf65b56d99da9496a10d2bdc3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fbyte/repository/archive.zip?sha=2fd468078ca5adfe842deb62cab7460c816b610e",
-                "reference": "2fd468078ca5adfe842deb62cab7460c816b610e",
+                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fbyte/repository/archive.zip?sha=4ca173a3ac39b9ebf65b56d99da9496a10d2bdc3",
+                "reference": "4ca173a3ac39b9ebf65b56d99da9496a10d2bdc3",
                 "shasum": ""
             },
             "require": {
-                "drupal/automatic_updates": "^4.1.0",
-                "drupal/autosave_form": "^1.11.0",
-                "drupal/better_exposed_filters": "^7.1.1",
-                "drupal/bpmn_io": "^3.0.5",
                 "drupal/byte_theme": "^1",
-                "drupal/canvas": "^1.11",
-                "drupal/captcha": "^2.0.10",
-                "drupal/checklistapi": "^2.1.7",
-                "drupal/coffee": "^2.0.1",
-                "drupal/core": "^11.3.9",
-                "drupal/crop": "^2.6.0",
-                "drupal/cva": "^1",
-                "drupal/dashboard": "^2.2.0",
-                "drupal/drupal_cms_helper": "^2.1.5",
-                "drupal/drupical": "^1.0.2",
-                "drupal/easy_breadcrumb": "^2.0.9",
-                "drupal/easy_email": "^3.0.7",
-                "drupal/easy_email_theme": "^1.1.0",
-                "drupal/eca": "^3.1.2",
-                "drupal/field_group": "^4.0.0",
-                "drupal/focal_point": "^2.1.2",
-                "drupal/friendlycaptcha": "^1.1.4",
-                "drupal/gin": "^5.0.12",
-                "drupal/gin_login": "^2.1.4",
-                "drupal/gin_toolbar": "^3.0.3",
-                "drupal/honeypot": "^2.2.2",
-                "drupal/jquery_ui": "^1.8.0",
-                "drupal/jquery_ui_resizable": "^2.1.0",
-                "drupal/klaro": "^3.0.10",
-                "drupal/linkit": "^7.0.15",
-                "drupal/login_emailusername": "^3.0.1",
-                "drupal/mailsystem": "^4.5.0",
-                "drupal/media_file_delete": "^1.3.1",
-                "drupal/media_library_bulk_upload": "^1.0.6",
-                "drupal/menu_link_attributes": "^1.7.0",
-                "drupal/metatag": "^2.2.0",
-                "drupal/modeler_api": "^1.1.2",
-                "drupal/navigation_extra_tools": "^1.3.2",
-                "drupal/pathauto": "^1.15.0",
-                "drupal/project_browser": "^2.1.3",
-                "drupal/redirect": "^1.13.0",
-                "drupal/sam": "^1.3.2",
-                "drupal/scheduler": "^2.2.2",
-                "drupal/scheduler_content_moderation_integration": "^3.0.5",
-                "drupal/search_api": "^1.40.0",
-                "drupal/search_api_exclude": "^2.0.3",
+                "drupal/core": "^11.4",
+                "drupal/drupal_cms_forms": "^2",
+                "drupal/drupal_cms_search": "^2",
+                "drupal/drupal_cms_site_template_base": "^2.2",
                 "drupal/selective_better_exposed_filters": "^3.0.3",
-                "drupal/seo_checklist": "^5.2.4",
-                "drupal/simple_sitemap": "^4.2.3",
-                "drupal/svg_image": "^3.2.2",
-                "drupal/symfony_mailer_lite": "^2.0.4",
-                "drupal/tagify": "^1.2.51",
-                "drupal/token": "^1.17.0",
-                "drupal/token_or": "^2.3.2",
-                "drupal/trash": "^3.0.27",
                 "drupal/ui_icons": "^1.1.2",
-                "drupal/view_password": "^6.0.5",
-                "drupal/views_infinite_scroll": "^2.0.3",
-                "drupal/webform": "^6.3",
-                "drupal/yoast_seo": "^2.2.0"
+                "drupal/views_infinite_scroll": "^2.0.3"
             },
             "require-dev": {
                 "cweagans/composer-patches": "^2"
@@ -3613,11 +3561,11 @@
             ],
             "description": "Designed for a SaaS product website, this template includes landing pages, a blog, newsletter sign up and other features.",
             "support": {
-                "source": "https://git.drupalcode.org/project/byte/-/tree/1.0.6"
+                "source": "https://git.drupalcode.org/project/byte/-/tree/1.1.0"
             },
             "abandoned": true,
-            "time": "2026-09-25T09:09:29+00:00",
-            "published-time": "2026-09-25T13:21:34+00:00"
+            "time": "2026-09-25T18:53:46+00:00",
+            "published-time": "2026-09-26T10:26:21+00:00"
         },
         {
             "name": "drupal/byte_theme",
@@ -3932,6 +3880,59 @@
                 "source": "https://git.drupalcode.org/project/canvas"
             },
             "published-time": "2026-12-16T18:46:13+00:00"
+        },
+        {
+            "name": "drupal/canvas_translate",
+            "version": "1.0.0-beta2",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/canvas_translate.git",
+                "reference": "1.0.0-beta2"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/canvas_translate-1.0.0-beta2.zip",
+                "reference": "1.0.0-beta2",
+                "shasum": "e1f986864f75d81b2d0fb0cf20af5852d0299b34"
+            },
+            "require": {
+                "drupal/canvas": "^1.11.0",
+                "drupal/core": "^11.3"
+            },
+            "require-dev": {
+                "drupal/ai": "^1.0"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "1.0.0-beta2",
+                    "datestamp": "1797701322",
+                    "security-coverage": {
+                        "status": "not-covered",
+                        "message": "Beta releases are not covered by Drupal security advisories."
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "lauriii",
+                    "homepage": "https://www.drupal.org/user/1078742"
+                }
+            ],
+            "description": "World-class in-house translation of Drupal Canvas content, delivered as a Canvas page extension.",
+            "homepage": "https://classic.drupal.org/project/canvas_translate",
+            "keywords": [
+                "Actively maintained",
+                "Multilingual"
+            ],
+            "support": {
+                "source": "https://git.drupalcode.org/project/canvas_translate"
+            },
+            "published-time": "2026-12-19T17:28:20+00:00"
         },
         {
             "name": "drupal/captcha",
@@ -4262,6 +4263,51 @@
                 "issues": "https://www.drupal.org/project/issues/conditional_fields"
             },
             "published-time": "2024-12-11T16:12:03+00:00"
+        },
+        {
+            "name": "drupal/config_language_lock",
+            "version": "1.0.2",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/config_language_lock.git",
+                "reference": "1.0.2"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/config_language_lock-1.0.2.zip",
+                "reference": "1.0.2",
+                "shasum": "9afa4129c97c280460e385b8bd8e423857c8382c"
+            },
+            "require": {
+                "drupal/core": "^11.2 || ^12"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "1.0.2",
+                    "datestamp": "1789203643",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "gábor hojtsy",
+                    "homepage": "https://www.drupal.org/user/4166"
+                }
+            ],
+            "description": "Locks configuration language to an independently configured language.",
+            "homepage": "https://www.drupal.org/project/config_language_lock",
+            "support": {
+                "source": "https://git.drupalcode.org/project/config_language_lock"
+            },
+            "published-time": "2026-09-12T09:00:22+00:00"
         },
         {
             "name": "drupal/core",
@@ -5269,47 +5315,6 @@
             "published-time": "2026-12-21T15:12:02+00:00"
         },
         {
-            "name": "drupal/drupal_cms_admin_ui",
-            "version": "2.1.6",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/drupal_cms_admin_ui.git",
-                "reference": "42cf4eb2aafb7f700558c7d18b9a14abbc0f3ea7"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_admin_ui/repository/archive.zip?sha=42cf4eb2aafb7f700558c7d18b9a14abbc0f3ea7",
-                "reference": "42cf4eb2aafb7f700558c7d18b9a14abbc0f3ea7",
-                "shasum": ""
-            },
-            "require": {
-                "drupal/automatic_updates": "^4.1",
-                "drupal/coffee": "^2",
-                "drupal/core": "^11.3.10",
-                "drupal/dashboard": "^2.2",
-                "drupal/drupal_cms_helper": "^2",
-                "drupal/drupical": "^1",
-                "drupal/gin": "^5",
-                "drupal/gin_login": "^2.1.4",
-                "drupal/navigation_extra_tools": "^1.3",
-                "drupal/project_browser": "^2.1.5",
-                "drupal/sam": "^1.2",
-                "drupal/tagify": "^1.2",
-                "drupal/view_password": "^6"
-            },
-            "type": "drupal-recipe",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "description": "Sets up a nice administrative theme and navigation.",
-            "support": {
-                "source": "https://git.drupalcode.org/project/drupal_cms_admin_ui/-/tree/2.1.6"
-            },
-            "time": "2026-09-23T15:55:17+00:00",
-            "published-time": "2026-09-23T20:09:03+00:00"
-        },
-        {
             "name": "drupal/drupal_cms_ai",
             "version": "2.3.2",
             "source": {
@@ -5352,117 +5357,6 @@
             },
             "time": "2026-12-21T09:43:50+00:00",
             "published-time": "2026-12-21T15:11:56+00:00"
-        },
-        {
-            "name": "drupal/drupal_cms_anti_spam",
-            "version": "2.1.6",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/drupal_cms_anti_spam.git",
-                "reference": "c27774ae216057009ffa0bd902229d6def5fd2c0"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_anti_spam/repository/archive.zip?sha=c27774ae216057009ffa0bd902229d6def5fd2c0",
-                "reference": "c27774ae216057009ffa0bd902229d6def5fd2c0",
-                "shasum": ""
-            },
-            "require": {
-                "drupal/captcha": "^2.0.7",
-                "drupal/core": "^11.3.10",
-                "drupal/friendly_captcha_challenge": "^0.9",
-                "drupal/friendlycaptcha": "^1.1",
-                "drupal/honeypot": "^2.1"
-            },
-            "type": "drupal-recipe",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "description": "Sets up anti-spam and anti-abuse functionality.",
-            "support": {
-                "source": "https://git.drupalcode.org/project/drupal_cms_anti_spam/-/tree/2.1.6"
-            },
-            "time": "2026-09-23T15:55:17+00:00",
-            "published-time": "2026-09-25T17:46:31+00:00"
-        },
-        {
-            "name": "drupal/drupal_cms_authentication",
-            "version": "2.1.6",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/drupal_cms_authentication.git",
-                "reference": "6a7dc4e892fe29561f716c881deb4fe85b493701"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_authentication/repository/archive.zip?sha=6a7dc4e892fe29561f716c881deb4fe85b493701",
-                "reference": "6a7dc4e892fe29561f716c881deb4fe85b493701",
-                "shasum": ""
-            },
-            "require": {
-                "drupal/bpmn_io": "^3",
-                "drupal/core": "^11.3.10",
-                "drupal/drupal_cms_helper": "^2",
-                "drupal/eca": "^3.0.1",
-                "drupal/login_emailusername": "^3",
-                "drupal/modeler_api": "^1",
-                "drupal/svg_image": "^3.1",
-                "drupal/token": "^1"
-            },
-            "type": "drupal-recipe",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "description": "Sets up a site with useful authentication features.",
-            "support": {
-                "source": "https://git.drupalcode.org/project/drupal_cms_authentication/-/tree/2.1.6"
-            },
-            "time": "2026-09-23T15:55:17+00:00",
-            "published-time": "2026-09-25T17:47:03+00:00"
-        },
-        {
-            "name": "drupal/drupal_cms_content_type_base",
-            "version": "2.1.6",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/drupal_cms_content_type_base.git",
-                "reference": "c317ecdbe24f843e1eccf182161205c450fcf884"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_content_type_base/repository/archive.zip?sha=c317ecdbe24f843e1eccf182161205c450fcf884",
-                "reference": "c317ecdbe24f843e1eccf182161205c450fcf884",
-                "shasum": ""
-            },
-            "require": {
-                "drupal/autosave_form": "^1.10",
-                "drupal/bpmn_io": "^3",
-                "drupal/canvas": "^1.11",
-                "drupal/core": "^11.3.10",
-                "drupal/drupal_cms_helper": "^2",
-                "drupal/eca": "^3.0.8",
-                "drupal/linkit": "^7",
-                "drupal/modeler_api": "^1",
-                "drupal/pathauto": "^1.13",
-                "drupal/scheduler": "^2.2",
-                "drupal/scheduler_content_moderation_integration": "^3.0.4",
-                "drupal/tagify": "^1.2",
-                "drupal/token": "^1",
-                "drupal/trash": "^3.0.13"
-            },
-            "type": "drupal-recipe",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "description": "Provides basic tools for creating content.",
-            "support": {
-                "source": "https://git.drupalcode.org/project/drupal_cms_content_type_base/-/tree/2.1.6"
-            },
-            "time": "2026-09-23T15:55:17+00:00",
-            "published-time": "2026-09-25T17:58:26+00:00"
         },
         {
             "name": "drupal/drupal_cms_forms",
@@ -5591,77 +5485,35 @@
             "published-time": "2026-12-21T15:11:03+00:00"
         },
         {
-            "name": "drupal/drupal_cms_media",
-            "version": "2.1.6",
+            "name": "drupal/drupal_cms_installer",
+            "version": "2.3.2",
             "source": {
                 "type": "git",
-                "url": "https://git.drupalcode.org/project/drupal_cms_media.git",
-                "reference": "94519e3bd7b319637bd8109f8dc737ff6d82714e"
+                "url": "https://git.drupalcode.org/project/drupal_cms_installer.git",
+                "reference": "57bf94a67cacf836a14945a789dcabdd141845c4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_media/repository/archive.zip?sha=94519e3bd7b319637bd8109f8dc737ff6d82714e",
-                "reference": "94519e3bd7b319637bd8109f8dc737ff6d82714e",
+                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_installer/repository/archive.zip?sha=57bf94a67cacf836a14945a789dcabdd141845c4",
+                "reference": "57bf94a67cacf836a14945a789dcabdd141845c4",
                 "shasum": ""
             },
             "require": {
-                "drupal/bpmn_io": "^3",
-                "drupal/core": "^11.3.10",
-                "drupal/drupal_cms_helper": "^2",
-                "drupal/drupal_cms_privacy_basic": "^2",
-                "drupal/eca": "^3.0.4",
-                "drupal/focal_point": "^2",
-                "drupal/media_file_delete": "^1",
-                "drupal/media_library_bulk_upload": "^1",
-                "drupal/modeler_api": "^1",
-                "drupal/svg_image": "^3.1",
-                "drupal/token": "^1"
+                "composer/composer": "^2.9",
+                "drupal/config_language_lock": "^1.0.1",
+                "drupal/recipe_locale": "^1"
             },
-            "type": "drupal-recipe",
+            "type": "drupal-profile",
             "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "GPL-2.0-or-later"
             ],
-            "description": "Sets up basic media types configuration including responsive image styles, view modes, focal point-based cropping and SVG images, video support, and file uploads.",
+            "description": "Provides install-time tweaks for Drupal CMS. Not to be used in production.",
             "support": {
-                "source": "https://git.drupalcode.org/project/drupal_cms_media/-/tree/2.1.6"
+                "source": "https://git.drupalcode.org/project/drupal_cms_installer/-/tree/2.3.2"
             },
-            "time": "2026-09-23T15:55:17+00:00",
-            "published-time": "2026-09-25T17:56:40+00:00"
-        },
-        {
-            "name": "drupal/drupal_cms_privacy_basic",
-            "version": "2.1.6",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/drupal_cms_privacy_basic.git",
-                "reference": "eb86c562733c6e15d21670bd4ae80514f8344408"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_privacy_basic/repository/archive.zip?sha=eb86c562733c6e15d21670bd4ae80514f8344408",
-                "reference": "eb86c562733c6e15d21670bd4ae80514f8344408",
-                "shasum": ""
-            },
-            "require": {
-                "drupal/bpmn_io": "^3",
-                "drupal/drupal_cms_content_type_base": "^2",
-                "drupal/eca": "^3.0.1",
-                "drupal/klaro": "^3",
-                "drupal/menu_link_attributes": "^1.5",
-                "drupal/modeler_api": "^1"
-            },
-            "type": "drupal-recipe",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "description": "Adds basic privacy features such as consent management and remote content blocking.",
-            "support": {
-                "source": "https://git.drupalcode.org/project/drupal_cms_privacy_basic/-/tree/2.1.6"
-            },
-            "time": "2026-09-23T15:55:17+00:00",
-            "published-time": "2026-09-25T18:00:56+00:00"
+            "time": "2026-12-21T09:43:50+00:00",
+            "published-time": "2026-12-21T15:12:11+00:00"
         },
         {
             "name": "drupal/drupal_cms_search",
@@ -5696,44 +5548,6 @@
             },
             "time": "2026-12-21T09:43:50+00:00",
             "published-time": "2026-12-21T15:12:16+00:00"
-        },
-        {
-            "name": "drupal/drupal_cms_seo_basic",
-            "version": "2.1.6",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/drupal_cms_seo_basic.git",
-                "reference": "812f16639dba2045aa97e96e96b82120e12abff8"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_seo_basic/repository/archive.zip?sha=812f16639dba2045aa97e96e96b82120e12abff8",
-                "reference": "812f16639dba2045aa97e96e96b82120e12abff8",
-                "shasum": ""
-            },
-            "require": {
-                "drupal/core": "^11.3.10",
-                "drupal/easy_breadcrumb": "^2.0.9",
-                "drupal/pathauto": "^1.13",
-                "drupal/redirect": "^1.10",
-                "drupal/token": "^1.15"
-            },
-            "suggest": {
-                "drupal/drupal_cms_accessibility_tools": "Adds automated checks to help ensure content conforms to web accessibility guidelines.",
-                "drupal/drupal_cms_google_analytics": "Adds website traffic tracking with Google Analytics.",
-                "drupal/drupal_cms_seo_tools": "Add additional SEO tools to help configure and manage meta tags, SEO analysis, sitemaps, with an SEO checklist and dashboard."
-            },
-            "type": "drupal-recipe",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "description": "Provides basic SEO best practices.",
-            "support": {
-                "source": "https://git.drupalcode.org/project/drupal_cms_seo_basic/-/tree/2.1.6"
-            },
-            "time": "2026-09-23T15:55:17+00:00",
-            "published-time": "2026-09-25T18:00:09+00:00"
         },
         {
             "name": "drupal/drupal_cms_seo_tools",
@@ -5789,56 +5603,67 @@
         },
         {
             "name": "drupal/drupal_cms_site_template_base",
-            "version": "1.x-dev",
+            "version": "2.3.2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/drupal_cms_site_template_base.git",
-                "reference": "bb853c23cd5540cf7aaff1488b5c59267a52a1cb"
+                "reference": "27dcfaa7ccc4b5b5b65f32aaeb10ae1f4a683391"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_site_template_base/repository/archive.zip?sha=bb853c23cd5540cf7aaff1488b5c59267a52a1cb",
-                "reference": "bb853c23cd5540cf7aaff1488b5c59267a52a1cb",
+                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_site_template_base/repository/archive.zip?sha=27dcfaa7ccc4b5b5b65f32aaeb10ae1f4a683391",
+                "reference": "27dcfaa7ccc4b5b5b65f32aaeb10ae1f4a683391",
                 "shasum": ""
             },
             "require": {
-                "drupal/drupal_cms_admin_ui": "^2",
-                "drupal/drupal_cms_anti_spam": "^2",
-                "drupal/drupal_cms_authentication": "^2",
-                "drupal/drupal_cms_helper": "^2",
-                "drupal/drupal_cms_media": "^2",
-                "drupal/drupal_cms_privacy_basic": "^2",
-                "drupal/drupal_cms_seo_basic": "^2",
+                "drupal/automatic_updates": "^4.1",
+                "drupal/autosave_form": "^1.10",
+                "drupal/canvas": "^1.11",
+                "drupal/coffee": "^2",
+                "drupal/core": "^11.4",
+                "drupal/dashboard": "^2.2",
+                "drupal/drupal_cms_helper": "^2.2.10",
+                "drupal/drupical": "^1",
+                "drupal/easy_breadcrumb": "^2.0.9",
                 "drupal/easy_email_express": "^1",
-                "drupal/site_template_helper": "^1.0.3"
+                "drupal/eca": "^3.1.2",
+                "drupal/field_group": "^3.6 || ^4",
+                "drupal/focal_point": "^2.1",
+                "drupal/gin": "^5",
+                "drupal/gin_login": "^2.1.4",
+                "drupal/gin_toolbar": "^3",
+                "drupal/klaro": "^3",
+                "drupal/linkit": "^7",
+                "drupal/login_emailusername": "^3",
+                "drupal/media_file_delete": "^1",
+                "drupal/media_library_bulk_upload": "^1",
+                "drupal/menu_link_attributes": "^1.5",
+                "drupal/metatag": "^2",
+                "drupal/modeler": "^1",
+                "drupal/navigation_extra_tools": "^1.3",
+                "drupal/pathauto": "^1.13",
+                "drupal/project_browser": "^2.1.5",
+                "drupal/recipe_locale": "^1",
+                "drupal/redirect": "^1.10",
+                "drupal/sam": "^2",
+                "drupal/scheduler": "^2.2",
+                "drupal/scheduler_content_moderation_integration": "^3.0.4",
+                "drupal/seo_checklist": "^5.2.1",
+                "drupal/simple_sitemap": "^4.2.2",
+                "drupal/svg_image": "^3.1",
+                "drupal/tagify": "^2.0.4",
+                "drupal/token_or": "^2.2",
+                "drupal/trash": "^3.0.13",
+                "drupal/view_password": "^6",
+                "drupal/yoast_seo": "^2.1"
             },
             "type": "drupal-recipe",
             "extra": {
                 "drupal-scaffold": {
                     "file-mapping": {
-                        "[project-root]/AGENTS.md": "AGENTS.md"
-                    }
-                },
-                "drupal-site-template": {
-                    "_comment": [
-                        "This section contains configuration used by drupal/site_template_helper to assist developers in creating site templates.",
-                        "It will be automatically removed by `drush site:export`, but you should be sure to delete this section before publishing your site template."
-                    ],
-                    "generate-theme": {
-                        "from": false,
-                        "info": {
-                            "name": "Blank",
-                            "regions": {
-                                "footer": "Footer",
-                                "header": "Header",
-                                "content": "Content"
-                            },
-                            "description": "A completely blank theme.",
-                            "libraries-override": {
-                                "core/normalize": false
-                            }
-                        },
-                        "name": "blank"
+                        "[web-root]/robots.txt": {
+                            "append": "robots.append.txt"
+                        }
                     }
                 }
             },
@@ -5846,38 +5671,29 @@
             "license": [
                 "GPL-2.0-or-later"
             ],
-            "description": "A blank template with the foundational features of Drupal CMS, for those who truly want to start from scratch.",
+            "description": "Provides the foundational features of Drupal CMS.",
             "support": {
-                "source": "https://git.drupalcode.org/project/drupal_cms_site_template_base/-/tree/1.x"
+                "source": "https://git.drupalcode.org/project/drupal_cms_site_template_base/-/tree/2.3.2"
             },
-            "time": "2026-05-22T14:09:08+00:00",
-            "published-time": "2026-05-22T18:10:26+00:00"
+            "time": "2026-12-21T09:43:50+00:00",
+            "published-time": "2026-12-21T15:12:31+00:00"
         },
         {
             "name": "drupal/drupal_cms_starter",
-            "version": "2.1.6",
+            "version": "2.3.2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/drupal_cms_starter.git",
-                "reference": "dc7a82ec639529334ad4bbac36cba7447cdf90cb"
+                "reference": "6ff34e84054205a3ebf086cc154414632bb389bc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_starter/repository/archive.zip?sha=dc7a82ec639529334ad4bbac36cba7447cdf90cb",
-                "reference": "dc7a82ec639529334ad4bbac36cba7447cdf90cb",
+                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_starter/repository/archive.zip?sha=6ff34e84054205a3ebf086cc154414632bb389bc",
+                "reference": "6ff34e84054205a3ebf086cc154414632bb389bc",
                 "shasum": ""
             },
             "require": {
-                "drupal/drupal_cms_admin_ui": "^2",
-                "drupal/drupal_cms_anti_spam": "^2",
-                "drupal/drupal_cms_authentication": "^2",
-                "drupal/drupal_cms_content_type_base": "^2",
-                "drupal/drupal_cms_helper": "^2",
-                "drupal/drupal_cms_media": "^2",
-                "drupal/drupal_cms_privacy_basic": "^2",
-                "drupal/drupal_cms_search": "^2",
-                "drupal/drupal_cms_seo_basic": "^2",
-                "drupal/easy_email_express": "^1.0.2",
+                "drupal/drupal_cms_site_template_base": "^2",
                 "drupal/mercury": "^1.0.5"
             },
             "type": "drupal-recipe",
@@ -5887,10 +5703,10 @@
             ],
             "description": "A basic site template to get started with Drupal CMS. Bring your own design, and build what you need.",
             "support": {
-                "source": "https://git.drupalcode.org/project/drupal_cms_starter/-/tree/2.1.6"
+                "source": "https://git.drupalcode.org/project/drupal_cms_starter/-/tree/2.3.2"
             },
-            "time": "2026-09-23T15:55:17+00:00",
-            "published-time": "2026-09-25T22:40:12+00:00"
+            "time": "2026-12-21T09:43:50+00:00",
+            "published-time": "2026-12-21T15:12:42+00:00"
         },
         {
             "name": "drupal/drupical",
@@ -6058,21 +5874,20 @@
         },
         {
             "name": "drupal/easy_email",
-            "version": "3.0.10",
+            "version": "4.0.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/easy_email.git",
-                "reference": "3.0.10"
+                "reference": "4.0.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/easy_email-3.0.10.zip",
-                "reference": "3.0.10",
-                "shasum": "c5911af2a2eb9ca41d50b729cfaa720ea8a441b1"
+                "url": "https://ftp.drupal.org/files/projects/easy_email-4.0.0.zip",
+                "reference": "4.0.0",
+                "shasum": "fbe99d4ec985191debcab5e0f609973dda5a095d"
             },
             "require": {
-                "drupal/core": "^10.3 || ^11",
-                "drupal/jquery_ui_resizable": "^2",
+                "drupal/core": "^10.3 || ^11 || ^12",
                 "drupal/token": "^1.0"
             },
             "require-dev": {
@@ -6086,8 +5901,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "3.0.10",
-                    "datestamp": "1794855655",
+                    "version": "4.0.0",
+                    "datestamp": "1798051083",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -6122,25 +5937,25 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/easy_email"
             },
-            "published-time": "2026-11-16T19:00:32+00:00"
+            "published-time": "2026-12-07T18:08:23+00:00"
         },
         {
             "name": "drupal/easy_email_express",
-            "version": "1.0.5",
+            "version": "1.0.6",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/easy_email_express.git",
-                "reference": "039b7497657f15cb62cfbebcf734c466510447ea"
+                "reference": "654aee4c7c930cfd8cc3549dc3a0060fae72b052"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Feasy_email_express/repository/archive.zip?sha=039b7497657f15cb62cfbebcf734c466510447ea",
-                "reference": "039b7497657f15cb62cfbebcf734c466510447ea",
+                "url": "https://git.drupalcode.org/api/v4/projects/project%2Feasy_email_express/repository/archive.zip?sha=654aee4c7c930cfd8cc3549dc3a0060fae72b052",
+                "reference": "654aee4c7c930cfd8cc3549dc3a0060fae72b052",
                 "shasum": ""
             },
             "require": {
                 "drupal/core": "^10.3 || ^11 || ^12",
-                "drupal/easy_email_standard": "^1.0.2",
+                "drupal/easy_email_standard": "^1.0.6",
                 "drupal/easy_email_types_core": "^1.0.3",
                 "drupal/easy_email_types_default": "^1.0.1"
             },
@@ -6158,26 +5973,26 @@
                 "issues": "https://www.drupal.org/project/issues/easy_email_express",
                 "source": "https://git.drupalcode.org/project/easy_email_express"
             },
-            "time": "2026-11-21T09:47:52+00:00",
-            "published-time": "2026-12-07T18:06:58+00:00"
+            "time": "2026-12-07T13:15:54+00:00",
+            "published-time": "2026-12-07T18:16:52+00:00"
         },
         {
             "name": "drupal/easy_email_standard",
-            "version": "1.0.5",
+            "version": "1.0.6",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/easy_email_standard.git",
-                "reference": "77ad1f83d111f881d5e24002fa5f97fd6b279a30"
+                "reference": "1ef8b616ba805ca95894ddb6dedd248d894843c9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Feasy_email_standard/repository/archive.zip?sha=77ad1f83d111f881d5e24002fa5f97fd6b279a30",
-                "reference": "77ad1f83d111f881d5e24002fa5f97fd6b279a30",
+                "url": "https://git.drupalcode.org/api/v4/projects/project%2Feasy_email_standard/repository/archive.zip?sha=1ef8b616ba805ca95894ddb6dedd248d894843c9",
+                "reference": "1ef8b616ba805ca95894ddb6dedd248d894843c9",
                 "shasum": ""
             },
             "require": {
                 "drupal/core": "^10.3.1 || ^11 || ^12",
-                "drupal/easy_email": "^3.0.2",
+                "drupal/easy_email": "^4",
                 "drupal/easy_email_theme": "^1",
                 "drupal/mailsystem": "^4",
                 "drupal/symfony_mailer_lite": "^2.0.1"
@@ -6196,7 +6011,7 @@
                 "issues": "https://www.drupal.org/project/issues/easy_email_standard",
                 "source": "https://git.drupalcode.org/project/easy_email_standard"
             },
-            "time": "2026-11-23T18:32:58+00:00",
+            "time": "2026-12-07T13:12:27+00:00",
             "published-time": "2026-12-07T18:13:05+00:00"
         },
         {
@@ -6283,21 +6098,21 @@
         },
         {
             "name": "drupal/easy_email_types_core",
-            "version": "1.0.5",
+            "version": "1.0.6",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/easy_email_types_core.git",
-                "reference": "8af874cbe5d1f82effe3ab59e385ae2837e767c4"
+                "reference": "06c93e861533de53925f7e64906459993ce619dd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Feasy_email_types_core/repository/archive.zip?sha=8af874cbe5d1f82effe3ab59e385ae2837e767c4",
-                "reference": "8af874cbe5d1f82effe3ab59e385ae2837e767c4",
+                "url": "https://git.drupalcode.org/api/v4/projects/project%2Feasy_email_types_core/repository/archive.zip?sha=06c93e861533de53925f7e64906459993ce619dd",
+                "reference": "06c93e861533de53925f7e64906459993ce619dd",
                 "shasum": ""
             },
             "require": {
                 "drupal/core": "^10.3 || ^11 || ^12",
-                "drupal/easy_email": "^3.0.2",
+                "drupal/easy_email": "^4",
                 "drupal/easy_email_text_format": "^1"
             },
             "type": "drupal-recipe",
@@ -6314,27 +6129,27 @@
                 "issues": "https://www.drupal.org/project/issues/easy_email_types_core",
                 "source": "https://git.drupalcode.org/project/easy_email_types_core"
             },
-            "time": "2026-11-21T09:48:06+00:00",
-            "published-time": "2026-12-07T18:03:46+00:00"
+            "time": "2026-12-07T13:19:44+00:00",
+            "published-time": "2026-12-07T18:20:42+00:00"
         },
         {
             "name": "drupal/easy_email_types_default",
-            "version": "1.0.3",
+            "version": "1.0.4",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/easy_email_types_default.git",
-                "reference": "8c54ff9e2041280cce2e09f0d5929bf3759996cf"
+                "reference": "9bd5901f4d588f8e89a1cfac09ab8632562083c3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Feasy_email_types_default/repository/archive.zip?sha=8c54ff9e2041280cce2e09f0d5929bf3759996cf",
-                "reference": "8c54ff9e2041280cce2e09f0d5929bf3759996cf",
+                "url": "https://git.drupalcode.org/api/v4/projects/project%2Feasy_email_types_default/repository/archive.zip?sha=9bd5901f4d588f8e89a1cfac09ab8632562083c3",
+                "reference": "9bd5901f4d588f8e89a1cfac09ab8632562083c3",
                 "shasum": ""
             },
             "require": {
                 "drupal/core": "^10.3 || ^11 || ^12",
-                "drupal/easy_email": "^3.0.2",
-                "drupal/easy_email_text_format": "^1.0.2"
+                "drupal/easy_email": "^4",
+                "drupal/easy_email_text_format": "^1"
             },
             "type": "drupal-recipe",
             "notification-url": "https://packagist.org/downloads/",
@@ -6350,8 +6165,8 @@
                 "issues": "https://www.drupal.org/project/issues/easy_email_types_default",
                 "source": "https://git.drupalcode.org/project/easy_email_types_default"
             },
-            "time": "2026-11-21T09:48:13+00:00",
-            "published-time": "2026-12-07T17:56:21+00:00"
+            "time": "2026-12-07T13:21:54+00:00",
+            "published-time": "2026-12-07T18:22:50+00:00"
         },
         {
             "name": "drupal/easy_encryption",
@@ -7253,99 +7068,6 @@
             "published-time": "2026-07-01T12:21:11+00:00"
         },
         {
-            "name": "drupal/friendly_captcha_challenge",
-            "version": "0.9.20",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/friendly_captcha_challenge.git",
-                "reference": "18c4ac5313314677af3792eb592d8c47c2ae4452"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Ffriendly_captcha_challenge/repository/archive.zip?sha=18c4ac5313314677af3792eb592d8c47c2ae4452",
-                "reference": "18c4ac5313314677af3792eb592d8c47c2ae4452",
-                "shasum": ""
-            },
-            "type": "drupal-library",
-            "extra": {
-                "installer-name": "friendly-challenge"
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "description": "Friendly Captcha widget (npm package friendly-challenge), packaged as a Drupal library.",
-            "homepage": "https://github.com/FriendlyCaptcha/friendly-challenge",
-            "support": {
-                "source": "https://git.drupalcode.org/project/friendly_captcha_challenge/-/tree/0.9.20"
-            },
-            "time": "2026-11-16T15:54:28+00:00",
-            "published-time": "2026-11-16T15:55:35+00:00"
-        },
-        {
-            "name": "drupal/friendlycaptcha",
-            "version": "1.1.4",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/friendlycaptcha.git",
-                "reference": "1.1.4"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/friendlycaptcha-1.1.4.zip",
-                "reference": "1.1.4",
-                "shasum": "1ec2d274d1462a8eecba0d695a51d39df0149194"
-            },
-            "require": {
-                "drupal/captcha": ">=1 || <=2",
-                "drupal/core": "^8.9 || ^9 || ^10 || ^11"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "1.1.4",
-                    "datestamp": "1745330350",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0+"
-            ],
-            "authors": [
-                {
-                    "name": "anybody",
-                    "homepage": "https://www.drupal.org/user/291091"
-                },
-                {
-                    "name": "grevil",
-                    "homepage": "https://www.drupal.org/user/3668491"
-                },
-                {
-                    "name": "jurgenhaas",
-                    "homepage": "https://www.drupal.org/user/168924"
-                },
-                {
-                    "name": "webflo",
-                    "homepage": "https://www.drupal.org/user/254778"
-                }
-            ],
-            "description": "Protect your website from spam and abuse while letting real people pass through with ease.",
-            "homepage": "https://www.drupal.org/project/friendlycaptcha",
-            "keywords": [
-                "Actively maintained",
-                "Security"
-            ],
-            "support": {
-                "source": "https://git.drupal.org/project/friendlycaptcha.git",
-                "issues": "https://www.drupal.org/project/issues/friendlycaptcha"
-            },
-            "published-time": "2025-04-22T13:59:04+00:00"
-        },
-        {
             "name": "drupal/gcontent_moderation",
             "version": "3.0.0-beta1",
             "source": {
@@ -7935,177 +7657,6 @@
                 "source": "https://git.drupalcode.org/project/inline_entity_form"
             },
             "published-time": "2026-11-18T10:51:20+00:00"
-        },
-        {
-            "name": "drupal/jquery_ui",
-            "version": "1.8.0",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/jquery_ui.git",
-                "reference": "8.x-1.8"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/jquery_ui-8.x-1.8.zip",
-                "reference": "8.x-1.8",
-                "shasum": "a53e99216a81d1e35fa357885656a2cf420f1a6a"
-            },
-            "require": {
-                "drupal/core": "^9.2 || ^10 || ^11"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "8.x-1.8",
-                    "datestamp": "1758954737",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "bnjmnm",
-                    "homepage": "https://www.drupal.org/user/2369194"
-                },
-                {
-                    "name": "jjeff",
-                    "homepage": "https://www.drupal.org/user/17190"
-                },
-                {
-                    "name": "lauriii",
-                    "homepage": "https://www.drupal.org/user/1078742"
-                },
-                {
-                    "name": "litwol",
-                    "homepage": "https://www.drupal.org/user/78134"
-                },
-                {
-                    "name": "mfb",
-                    "homepage": "https://www.drupal.org/user/12302"
-                },
-                {
-                    "name": "mfer",
-                    "homepage": "https://www.drupal.org/user/25701"
-                },
-                {
-                    "name": "mikelutz",
-                    "homepage": "https://www.drupal.org/user/2972409"
-                },
-                {
-                    "name": "nod_",
-                    "homepage": "https://www.drupal.org/user/598310"
-                },
-                {
-                    "name": "phenaproxima",
-                    "homepage": "https://www.drupal.org/user/205645"
-                },
-                {
-                    "name": "rajeshreeputra",
-                    "homepage": "https://www.drupal.org/user/3418561"
-                },
-                {
-                    "name": "robloach",
-                    "homepage": "https://www.drupal.org/user/61114"
-                },
-                {
-                    "name": "sun",
-                    "homepage": "https://www.drupal.org/user/54136"
-                },
-                {
-                    "name": "webchick",
-                    "homepage": "https://www.drupal.org/user/24967"
-                },
-                {
-                    "name": "wim leers",
-                    "homepage": "https://www.drupal.org/user/99777"
-                },
-                {
-                    "name": "zrpnr",
-                    "homepage": "https://www.drupal.org/user/1448368"
-                }
-            ],
-            "description": "Provides jQuery UI library.",
-            "homepage": "https://www.drupal.org/project/jquery_ui",
-            "keywords": [
-                "Developer tools",
-                "Minimally maintained"
-            ],
-            "support": {
-                "source": "https://git.drupalcode.org/project/jquery_ui"
-            },
-            "published-time": "2025-09-27T06:32:10+00:00"
-        },
-        {
-            "name": "drupal/jquery_ui_resizable",
-            "version": "2.1.0",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/jquery_ui_resizable.git",
-                "reference": "2.1.0"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/jquery_ui_resizable-2.1.0.zip",
-                "reference": "2.1.0",
-                "shasum": "f1f15c5fe01f11e5348d502e2df836d0c492f507"
-            },
-            "require": {
-                "drupal/core": "^9.2 || ^10 || ^11",
-                "drupal/jquery_ui": "^1.7"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "2.1.0",
-                    "datestamp": "1717031358",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "bnjmnm",
-                    "homepage": "https://www.drupal.org/user/2369194"
-                },
-                {
-                    "name": "lauriii",
-                    "homepage": "https://www.drupal.org/user/1078742"
-                },
-                {
-                    "name": "nod_",
-                    "homepage": "https://www.drupal.org/user/598310"
-                },
-                {
-                    "name": "phenaproxima",
-                    "homepage": "https://www.drupal.org/user/205645"
-                },
-                {
-                    "name": "zrpnr",
-                    "homepage": "https://www.drupal.org/user/1448368"
-                }
-            ],
-            "description": "Provides jQuery UI Resizable library.",
-            "homepage": "https://www.drupal.org/project/jquery_ui_resizable",
-            "keywords": [
-                "Actively maintained",
-                "Developer tools"
-            ],
-            "support": {
-                "source": "https://git.drupalcode.org/project/jquery_ui_resizable"
-            },
-            "published-time": "2024-05-30T01:08:35+00:00"
         },
         {
             "name": "drupal/js_cookie",
@@ -9922,6 +9473,59 @@
             "published-time": "2026-01-24T02:48:26+00:00"
         },
         {
+            "name": "drupal/recipe_locale",
+            "version": "1.0.1",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/recipe_locale.git",
+                "reference": "1.0.1"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/recipe_locale-1.0.1.zip",
+                "reference": "1.0.1",
+                "shasum": "3095375952dd4f78b1df993e55b342de90d37e81"
+            },
+            "require": {
+                "drupal/core": "^11.4 || ^12"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "1.0.1",
+                    "datestamp": "1796854136",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "gábor hojtsy",
+                    "homepage": "https://www.drupal.org/user/4166"
+                },
+                {
+                    "name": "phenaproxima",
+                    "homepage": "https://www.drupal.org/user/205645"
+                }
+            ],
+            "description": "Keeps a list of the recipes applied to the site, so the Interface Translation module can download and update their translations.",
+            "homepage": "https://www.drupal.org/project/recipe_locale",
+            "keywords": [
+                "Actively maintained",
+                "Multilingual"
+            ],
+            "support": {
+                "source": "https://git.drupalcode.org/project/recipe_locale"
+            },
+            "published-time": "2026-12-09T22:08:35+00:00"
+        },
+        {
             "name": "drupal/redirect",
             "version": "1.14.0",
             "source": {
@@ -10042,20 +9646,20 @@
         },
         {
             "name": "drupal/sam",
-            "version": "1.3.2",
+            "version": "2.0.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/sam.git",
-                "reference": "1.3.2"
+                "reference": "2.0.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/sam-1.3.2.zip",
-                "reference": "1.3.2",
-                "shasum": "455bbdaa3565842fb848ad5c7c38126cfa5e8e4c"
+                "url": "https://ftp.drupal.org/files/projects/sam-2.0.0.zip",
+                "reference": "2.0.0",
+                "shasum": "835a9f16f645f6d156d41da96f0e52c5d55c48d4"
             },
             "require": {
-                "drupal/core": "^9.2 || ^10 || ^11"
+                "drupal/core": "^11.2 || ^12"
             },
             "require-dev": {
                 "drupal/entity_reference_revisions": "*",
@@ -10064,8 +9668,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "1.3.2",
-                    "datestamp": "1733343161",
+                    "version": "2.0.0",
+                    "datestamp": "1796049993",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -10100,7 +9704,7 @@
                 "source": "http://cgit.drupalcode.org/sam",
                 "issues": "http://drupal.org/project/issues/sam"
             },
-            "published-time": "2024-12-04T20:12:33+00:00"
+            "published-time": "2026-11-30T14:46:13+00:00"
         },
         {
             "name": "drupal/scheduler",
@@ -10578,22 +10182,23 @@
         },
         {
             "name": "drupal/site_template_helper",
-            "version": "1.0.4",
+            "version": "2.0.2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/site_template_helper.git",
-                "reference": "df40651370a5a9833dd9ca10be9597d83bfb5e93"
+                "reference": "9abf542a79db2933850584d9b36c995d2d1e12af"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fsite_template_helper/repository/archive.zip?sha=df40651370a5a9833dd9ca10be9597d83bfb5e93",
-                "reference": "df40651370a5a9833dd9ca10be9597d83bfb5e93",
+                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fsite_template_helper/repository/archive.zip?sha=9abf542a79db2933850584d9b36c995d2d1e12af",
+                "reference": "9abf542a79db2933850584d9b36c995d2d1e12af",
                 "shasum": ""
             },
             "require": {
-                "composer-plugin-api": "^2",
-                "drupal/core": ">=10.3",
-                "symfony/console": "^7"
+                "composer-plugin-api": "^2"
+            },
+            "require-dev": {
+                "drupal/core-composer-scaffold": "*"
             },
             "type": "composer-plugin",
             "extra": {
@@ -10610,10 +10215,10 @@
             ],
             "description": "Provides tooling and scaffolding for setting up Drupal site templates.",
             "support": {
-                "source": "https://git.drupalcode.org/project/site_template_helper/-/tree/1.0.4"
+                "source": "https://git.drupalcode.org/project/site_template_helper/-/tree/2.0.2"
             },
-            "time": "2026-06-26T20:44:48+00:00",
-            "published-time": "2026-06-26T20:45:51+00:00"
+            "time": "2026-12-08T23:19:00+00:00",
+            "published-time": "2026-12-09T04:27:29+00:00"
         },
         {
             "name": "drupal/svg_image",
@@ -10791,37 +10396,47 @@
         },
         {
             "name": "drupal/tagify",
-            "version": "1.2.56",
+            "version": "2.0.7",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/tagify.git",
-                "reference": "1.2.56"
+                "reference": "2.0.7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/tagify-1.2.56.zip",
-                "reference": "1.2.56",
-                "shasum": "97c1f69b5e2990bb291ac9599a5fbaebc57c9713"
+                "url": "https://ftp.drupal.org/files/projects/tagify-2.0.7.zip",
+                "reference": "2.0.7",
+                "shasum": "82c7a04f94acdb7541139eac2896d8f710abca9b"
             },
             "require": {
-                "drupal/core": "^8.8 || ^9 || ^10 || ^11"
+                "drupal/core": "^10.3 || ^11 || ^12"
             },
             "require-dev": {
-                "drupal/better_exposed_filters": "^7.0",
+                "drupal/ai": "1.6.x-dev",
+                "drupal/better_exposed_filters": "^7.1",
                 "drupal/facets": "^2.0",
                 "drupal/iconify_icons": "*",
                 "drupal/search_api": "^1.31",
+                "drupal/token": "^1.15",
                 "drupal/ui_icons": "*",
-                "drupal/ui_icons_field": "*"
+                "drupal/ui_icons_field": "*",
+                "drupal/webform": "^6.3",
+                "drush/drush": "^13 || ^14"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "1.2.56",
-                    "datestamp": "1797424280",
+                    "version": "2.0.7",
+                    "datestamp": "1797424166",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
+                    }
+                },
+                "drupal-scaffold": {
+                    "file-mapping": {
+                        "[project-root]/.editorconfig": false,
+                        "[project-root]/.gitattributes": false
                     }
                 }
             },
@@ -10845,7 +10460,7 @@
                 "source": "https://git.drupalcode.org/project/tagify",
                 "issues": "https://www.drupal.org/project/issues/tagify"
             },
-            "published-time": "2026-12-16T12:30:59+00:00"
+            "published-time": "2026-12-16T12:29:05+00:00"
         },
         {
             "name": "drupal/telephone",
@@ -20089,9 +19704,9 @@
     "aliases": [],
     "minimum-stability": "alpha",
     "stability-flags": {
+        "drupal/canvas_translate": 10,
         "drupal/conditional_fields": 15,
         "drupal/crm": 10,
-        "drupal/drupal_cms_site_template_base": 20,
         "drupal/entitygroupfield": 5,
         "drupal/entitygroupfield_lite": 10,
         "drupal/gcontent_moderation": 10,
