@@ -19,57 +19,24 @@
             "name": "drupal",
             "type": "composer",
             "url": "https://packages.drupal.org/8",
-            "only": [
-                "drupal/*"
-            ]
+            "only": ["drupal/*"]
         }
     ],
     "require": {
         "composer/composer": "^2.9.8",
         "composer/installers": "^2.3",
-        "drupal/auto_entitylabel": "^3.4",
-        "drupal/belgrade": "^3.0",
-        "drupal/byte": "^1",
         "drupal/canvas_translate": "@beta",
-        "drupal/conditional_fields": "^4.0@alpha",
         "drupal/core-composer-scaffold": "^11.5",
         "drupal/core-project-message": "^11.5",
         "drupal/core-recipe-unpack": "^11.5",
         "drupal/core-recommended": "^11.5",
         "drupal/core-vendor-hardening": "^11.5",
-        "drupal/crm": "^1.0@beta",
-        "drupal/cshs": "^4.0",
-        "drupal/drupal_cms_accessibility_tools": "^2",
-        "drupal/drupal_cms_ai": "^2",
-        "drupal/drupal_cms_forms": "^2",
-        "drupal/drupal_cms_google_analytics": "^2",
         "drupal/drupal_cms_installer": "^2",
-        "drupal/drupal_cms_seo_tools": "^2",
-        "drupal/drupal_cms_starter": "^2",
-        "drupal/entitygroupfield": "^2.0@RC",
-        "drupal/entitygroupfield_lite": "^1.0@beta",
-        "drupal/fpa": "^4.0",
-        "drupal/gcontent_moderation": "^3.0@beta",
-        "drupal/group": "^3.3",
-        "drupal/nodeaccess": "^2.0@alpha",
         "drupal/pantheon_advanced_page_cache": "^2.3.1",
-        "drupal/paragraphs": "^1.20",
-        "drupal/profile": "^1.14",
-        "drupal/pwa": "^2.1@beta",
-        "drupal/recipe_installer_kit": "^1.0.4",
-        "drupal/rules": "^4.0",
         "drupal/site_template_helper": "^2",
-        "drupal/tac_lite": "^2.0",
-        "drupal/token": "^1.17",
-        "drupal/views_autocomplete_filters": "^2.0",
-        "drupal/views_data_export": "^1.9",
-        "drupal/webform": "@beta",
-        "drupal/workbench": "^1.6",
-        "drupal/workbench_access": "^2.0",
         "internal/dload": "^1.17",
         "pantheon-systems/drupal-integrations": "^11.1",
-        "pantheon-upstreams/upstream-configuration": "dev-main",
-        "symfony/polyfill-deepclone": "*"
+        "pantheon-upstreams/upstream-configuration": "dev-main"
     },
     "require-dev": {
         "drush/drush": "^13.7"
@@ -77,7 +44,7 @@
     "conflict": {
         "drupal/drupal": "*"
     },
-    "minimum-stability": "beta",
+    "minimum-stability": "stable",
     "prefer-stable": true,
     "config": {
         "allow-plugins": {
@@ -97,7 +64,7 @@
         "sort-packages": true,
         "optimize-autoloader": true,
         "platform": {
-            "php": "8.3.14"
+            "php": "8.5.9"
         }
     },
     "extra": {
@@ -109,51 +76,23 @@
             },
             "locations": {
                 "web-root": "web/"
-            },
-            "allowed-packages": [
-                "drupal/drupal_cms_site_template_base",
-                "drupal/drupal_cms_seo_tools"
-            ]
+            }
         },
         "installer-paths": {
-            "web/private/scripts/quicksilver/{$name}/": [
-                "type:quicksilver-script"
-            ],
-            "web/core": [
-                "type:drupal-core"
-            ],
-            "web/libraries/{$name}": [
-                "type:drupal-library"
-            ],
-            "web/modules/contrib/{$name}": [
-                "type:drupal-module"
-            ],
-            "web/profiles/contrib/{$name}": [
-                "type:drupal-profile"
-            ],
-            "web/themes/contrib/{$name}": [
-                "type:drupal-theme"
-            ],
-            "./drush/Commands/contrib/{$name}": [
-                "type:drupal-drush"
-            ],
-            "web/modules/custom/{$name}": [
-                "type:drupal-custom-module"
-            ],
-            "web/profiles/custom/{$name}": [
-                "type:drupal-custom-profile"
-            ],
-            "./recipes/{$name}": [
-                "type:drupal-recipe"
-            ],
-            "web/themes/custom/{$name}": [
-                "type:drupal-custom-theme"
-            ]
+            "web/private/scripts/quicksilver/{$name}/": ["type:quicksilver-script"],
+            "web/core": ["type:drupal-core"],
+            "web/libraries/{$name}": ["type:drupal-library"],
+            "web/modules/contrib/{$name}": ["type:drupal-module"],
+            "web/profiles/contrib/{$name}": ["type:drupal-profile"],
+            "web/themes/contrib/{$name}": ["type:drupal-theme"],
+            "./drush/Commands/contrib/{$name}": ["type:drupal-drush"],
+            "web/modules/custom/{$name}": ["type:drupal-custom-module"],
+            "web/profiles/custom/{$name}": ["type:drupal-custom-profile"],
+            "./recipes/{$name}": ["type:drupal-recipe"],
+            "web/themes/custom/{$name}": ["type:drupal-custom-theme"]
         },
         "drupal-core-project-message": {
-            "include-keys": [
-                "support"
-            ],
+            "include-keys": ["support"],
             "post-create-project-cmd-message": [
                 "<bg=blue;fg=white>                                                   </>",
                 "<bg=blue;fg=white>  You're all set to get started with Drupal CMS!   </>",
@@ -172,16 +111,10 @@
             "@composer drupal:recipe-unpack",
             "DrupalComposerManaged\\ComposerScripts::postUpdate"
         ],
-        "post-install-cmd": [
-            "@post-update-cmd"
-        ],
-        "pre-update-cmd": [
-            "DrupalComposerManaged\\ComposerScripts::preUpdate"
-        ]
+        "post-install-cmd": ["@post-update-cmd"],
+        "pre-update-cmd": ["DrupalComposerManaged\\ComposerScripts::preUpdate"]
     },
     "autoload": {
-        "classmap": [
-            "upstream-configuration/scripts/ComposerScripts.php"
-        ]
+        "classmap": ["upstream-configuration/scripts/ComposerScripts.php"]
     }
 }
