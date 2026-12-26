@@ -37,6 +37,7 @@
         "drupal/pantheon_advanced_page_cache": "^2.3.1",
         "drupal/recipe_installer_kit": "^1.0",
         "drupal/site_template_helper": "^2",
+        "drupal/ui_icons": "^1.1",
         "internal/dload": "^1.17",
         "pantheon-systems/drupal-integrations": "^11.1",
         "pantheon-upstreams/upstream-configuration": "dev-main"
