@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3b90534278f6580a27f285f9707127d9",
+    "content-hash": "4dab53b5bb39b066a657eeb41c652510",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -1796,6 +1796,51 @@
             "published-time": "2026-12-19T17:28:20+00:00"
         },
         {
+            "name": "drupal/config_language_lock",
+            "version": "1.0.2",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/config_language_lock.git",
+                "reference": "1.0.2"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/config_language_lock-1.0.2.zip",
+                "reference": "1.0.2",
+                "shasum": "9afa4129c97c280460e385b8bd8e423857c8382c"
+            },
+            "require": {
+                "drupal/core": "^11.2 || ^12"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "1.0.2",
+                    "datestamp": "1789203643",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "gábor hojtsy",
+                    "homepage": "https://www.drupal.org/user/4166"
+                }
+            ],
+            "description": "Locks configuration language to an independently configured language.",
+            "homepage": "https://www.drupal.org/project/config_language_lock",
+            "support": {
+                "source": "https://git.drupalcode.org/project/config_language_lock"
+            },
+            "published-time": "2026-09-12T09:00:22+00:00"
+        },
+        {
             "name": "drupal/core",
             "version": "11.5.1",
             "source": {
@@ -2261,6 +2306,37 @@
             "published-time": "2026-12-16T18:03:26+00:00"
         },
         {
+            "name": "drupal/drupal_cms_installer",
+            "version": "2.3.2",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/drupal_cms_installer.git",
+                "reference": "57bf94a67cacf836a14945a789dcabdd141845c4"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://git.drupalcode.org/api/v4/projects/project%2Fdrupal_cms_installer/repository/archive.zip?sha=57bf94a67cacf836a14945a789dcabdd141845c4",
+                "reference": "57bf94a67cacf836a14945a789dcabdd141845c4",
+                "shasum": ""
+            },
+            "require": {
+                "composer/composer": "^2.9",
+                "drupal/config_language_lock": "^1.0.1",
+                "drupal/recipe_locale": "^1"
+            },
+            "type": "drupal-profile",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "description": "Provides install-time tweaks for Drupal CMS. Not to be used in production.",
+            "support": {
+                "source": "https://git.drupalcode.org/project/drupal_cms_installer/-/tree/2.3.2"
+            },
+            "time": "2026-12-21T09:43:50+00:00",
+            "published-time": "2026-12-21T15:12:11+00:00"
+        },
+        {
             "name": "drupal/pantheon_advanced_page_cache",
             "version": "2.5.0",
             "source": {
@@ -2408,6 +2484,59 @@
             },
             "time": "2026-01-23T21:47:55+00:00",
             "published-time": "2026-01-24T02:48:26+00:00"
+        },
+        {
+            "name": "drupal/recipe_locale",
+            "version": "1.0.1",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/recipe_locale.git",
+                "reference": "1.0.1"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/recipe_locale-1.0.1.zip",
+                "reference": "1.0.1",
+                "shasum": "3095375952dd4f78b1df993e55b342de90d37e81"
+            },
+            "require": {
+                "drupal/core": "^11.4 || ^12"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "1.0.1",
+                    "datestamp": "1796854136",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "gábor hojtsy",
+                    "homepage": "https://www.drupal.org/user/4166"
+                },
+                {
+                    "name": "phenaproxima",
+                    "homepage": "https://www.drupal.org/user/205645"
+                }
+            ],
+            "description": "Keeps a list of the recipes applied to the site, so the Interface Translation module can download and update their translations.",
+            "homepage": "https://www.drupal.org/project/recipe_locale",
+            "keywords": [
+                "Actively maintained",
+                "Multilingual"
+            ],
+            "support": {
+                "source": "https://git.drupalcode.org/project/recipe_locale"
+            },
+            "published-time": "2026-12-09T22:08:35+00:00"
         },
         {
             "name": "drupal/site_template_helper",

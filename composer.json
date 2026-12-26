@@ -33,6 +33,7 @@
         "drupal/core-recipe-unpack": "^11.5",
         "drupal/core-recommended": "^11.5",
         "drupal/core-vendor-hardening": "^11.5",
+        "drupal/drupal_cms_installer": "^2.3",
         "drupal/pantheon_advanced_page_cache": "^2.3.1",
         "drupal/recipe_installer_kit": "^1.0",
         "drupal/site_template_helper": "^2",
